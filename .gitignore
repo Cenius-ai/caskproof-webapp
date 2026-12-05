@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.caskproof-demo/
+caskproof_proof_log.csv
+proof_log.csv
+.env
