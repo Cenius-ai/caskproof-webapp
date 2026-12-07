@@ -40,7 +40,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Folder layout: `tests/`. Run `./install.sh` once to install packages and populate demo data — the app is ready to use immediately after. Built in Full-stack app (22 files). Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+Folder layout: `tests/`. Run `./install.sh` once to install packages and populate demo data — the app is ready to use immediately after. Built in Full-stack app (12 files). Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
